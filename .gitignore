@@ -1,0 +1,7 @@
+subtitles
+summary
+__pycache__/
+*.pyc
+.env
+.venv/
+.ipynb_checkpoints/
